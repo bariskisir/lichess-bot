@@ -28,7 +28,7 @@
     "react-dom": "19.3.0",
     "stockfish": "19.0.0",
     "stockfish-10": "npm:stockfish@10.0.2",
-    "ws": "8.22.0",
+    "ws": "8.23.0",
     "zod": "4.6.6"
   },
   "devDependencies": {
